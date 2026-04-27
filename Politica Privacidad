@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Política de Privacidad - MeteoMedrano</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body { font-family: Arial, sans-serif; margin: 40px; line-height: 1.6; }
+h1 { color: #2c3e50; }
+h2 { color: #34495e; }
+</style>
+</head>
+<body>
+
+<h1>Política de Privacidad — MeteoMedrano (iOS)</h1>
+<p><strong>Última actualización:</strong> 2026</p>
+<p><strong>Desarrollador:</strong> José Medrano</p>
+
+<h2>1. Información general</h2>
+<p>MeteoMedrano es una aplicación de meteorología para iOS cuyo propósito es mostrar información del clima en tiempo real. La app no recopila, almacena ni comparte datos personales de los usuarios.</p>
+
+<h2>2. Datos que recopilamos</h2>
+<p>La aplicación no solicita registro, no crea cuentas, no usa formularios, no pide permisos sensibles y no recopila ningún tipo de información personal.</p>
+
+<h2>3. Datos meteorológicos</h2>
+<p>La app únicamente consulta estaciones meteorológicas públicas o privadas, webcams públicas y servicios de predicción del tiempo. Estos datos no permiten identificar a ninguna persona.</p>
+
+<h2>4. Uso de la información</h2>
+<p>La información meteorológica se utiliza exclusivamente para mostrar datos del clima en tiempo real, webcams públicas, mapas y previsiones.</p>
+
+<h2>5. Servicios de terceros</h2>
+<p>La app puede conectarse a APIs meteorológicas, webcams públicas y mapas interactivos. Estos servicios no reciben datos personales del usuario.</p>
+
+<h2>6. Seguridad</h2>
+<p>La app utiliza únicamente el cifrado estándar de iOS para las comunicaciones.</p>
+
+<h2>7. Derechos del usuario</h2>
+<p>Como la app no recopila datos personales, no existe información que el usuario deba solicitar, modificar o eliminar.</p>
+
+<h2>8. Cambios en la política</h2>
+<p>Cualquier cambio en esta política se publicará en la App Store junto con la actualización de la aplicación.</p>
+
+<h2>9. Contacto</h2>
+<p>Para consultas relacionadas con esta política: José Medrano</p>
+
+</body>
+</html>
